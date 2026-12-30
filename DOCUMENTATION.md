@@ -4,4 +4,5 @@ Flow: tap anywhere, Santa entrance + whoosh + music-box Jingle Bells, tap Santa 
 Tech: HTML/CSS/JS, canvas bouquet, WebAudio. No build step.
 Run: python3 -m http.server 8000
 Deploy: GitHub Pages, main branch, root folder.
+Live URL: https://sojujuu.github.io/secret-santa/
 Rules: bouquet material only jhoanna/jhoanne/chi/chiii/chii/bub/bubb/bububb. No mute UI. Exact letter wording preserved.
