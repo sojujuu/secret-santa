@@ -1,5 +1,6 @@
 
-*{box-sizing:border-box}
+*{box-sizing:border-box;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+html,body{margin:0;padding:0;width:100%;height:100%;background:#000;display:flex;align-items:center;justify-content:center;min-height:100dvh}
 .wrap{font-family:Georgia,serif;color:#fff;background:linear-gradient(#071226 0%,#0d2347 58%,#1b3c68 76%,#e8f2ff 76.3%,#fbfdff 100%);border-radius:24px;overflow:hidden;position:relative;text-align:center;box-shadow:inset 0 0 0 1px #ffffff22}
 .moon{position:absolute;top:24px;right:30px;width:62px;height:62px;border-radius:50%;background:#f7e8b0;box-shadow:0 0 42px #f7e8b099;z-index:0}
 .star{position:absolute;color:#fff;font-size:10px;opacity:.85;z-index:0}
@@ -68,9 +69,9 @@ h3{margin:0;padding:52px 18px 0;font-size:27px;font-weight:400;position:relative
 @media (max-width:430px){h3{font-size:24px;padding-top:48px}.santaBtn svg{width:76vw}.sleigh.land{top:178px}.sleigh.parked{transform:scale(.32);top:calc(100% - 168px)}.stage{bottom:100px}}
 @media (prefers-reduced-motion:reduce){.dock button,.santaBtn,.bagSway,.hostWave,.leg,.wavearm,.snowdot{transition:none;animation:none}}
 .wrap{width:100%;height:auto;max-height:none;aspect-ratio:16/9;container-type:inline-size;margin:0 auto}
-.wrap.phone{width:min(360px,100%);aspect-ratio:9/16}
+.wrap.phone{width:min(430px,100%);aspect-ratio:9/16}
 .wrap.laptop{width:100%;aspect-ratio:16/9}
-@media (max-width:540px){.wrap{aspect-ratio:9/16}}
+@media (max-width:540px){.wrap{aspect-ratio:9/16;width:100%;border-radius:0;min-height:100dvh}}
 .moon{width:9cqw;height:9cqw;top:3.4cqw;right:4cqw}
 .replay{top:2cqw;left:2cqw;padding:1cqw 1.8cqw;font-size:clamp(10px,1.7cqw,12px)}
 .modes{position:absolute;top:2cqw;right:2cqw;z-index:8;display:flex;gap:6px}
