@@ -31,7 +31,7 @@ h3{margin:0;padding:52px 18px 0;font-size:27px;font-weight:400;position:relative
 .santaBtn{background:none;border:none;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;animation:bob 2.4s ease-in-out infinite;filter:drop-shadow(0 14px 16px #17365e55)}
 .santaBtn svg{width:min(330px,80vw);height:auto;display:block;overflow:visible}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-.hostWave{transform-origin:204px 134px;animation:wave2 .9s ease-in-out infinite alternate}
+.hostWave{transform-box:fill-box;transform-origin:0% 100%;animation:wave2 .9s ease-in-out infinite alternate}
 @keyframes wave2{from{transform:rotate(-4deg)}to{transform:rotate(8deg)}}
 .bagSway{transform-origin:292px 262px;animation:bagsway 4.8s cubic-bezier(.37,0,.63,1) infinite;will-change:transform}
 @keyframes bagsway{0%,100%{transform:rotate(-.7deg)}50%{transform:rotate(.7deg)}}
@@ -76,6 +76,8 @@ h3{margin:0;padding:52px 18px 0;font-size:27px;font-weight:400;position:relative
 .wrap.laptop{width:100%;aspect-ratio:16/9}
 @media (max-width:540px){
 .wrap,.wrap.phone,.wrap.laptop{width:100vw!important;height:100dvh!important;min-height:100dvh!important;border-radius:0!important;aspect-ratio:unset!important;margin:0!important;max-width:none!important;padding-bottom:env(safe-area-inset-bottom)}
+.santaBtn svg{overflow:visible;width:72cqw}
+.stage{overflow:visible}
 }.dock{bottom:max(14px,env(safe-area-inset-bottom))!important}
 .moon{width:9cqw;height:9cqw;top:3.4cqw;right:4cqw}
 .replay{top:2cqw;left:2cqw;padding:1cqw 1.8cqw;font-size:clamp(10px,1.7cqw,12px)}
