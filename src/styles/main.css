@@ -74,8 +74,9 @@ h3{margin:0;padding:52px 18px 0;font-size:27px;font-weight:400;position:relative
 .wrap{width:100%;height:auto;max-height:none;aspect-ratio:16/9;container-type:inline-size;margin:0 auto}
 .wrap.phone{width:min(430px,100%);aspect-ratio:9/16}
 .wrap.laptop{width:100%;aspect-ratio:16/9}
-@media (max-width:540px){.wrap{width:100vw;height:100dvh;min-height:100dvh;border-radius:0;aspect-ratio:unset!important;margin:0;padding-bottom:env(safe-area-inset-bottom)}
-.dock{bottom:max(14px,env(safe-area-inset-bottom))!important}}
+@media (max-width:540px){
+.wrap,.wrap.phone,.wrap.laptop{width:100vw!important;height:100dvh!important;min-height:100dvh!important;border-radius:0!important;aspect-ratio:unset!important;margin:0!important;max-width:none!important;padding-bottom:env(safe-area-inset-bottom)}
+}.dock{bottom:max(14px,env(safe-area-inset-bottom))!important}
 .moon{width:9cqw;height:9cqw;top:3.4cqw;right:4cqw}
 .replay{top:2cqw;left:2cqw;padding:1cqw 1.8cqw;font-size:clamp(10px,1.7cqw,12px)}
 .modes{position:absolute;top:2cqw;right:2cqw;z-index:8;display:flex;gap:6px}
